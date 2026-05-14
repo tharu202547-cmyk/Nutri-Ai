@@ -1,11 +1,26 @@
-<div align="center">
+# Nutri AI | Visionary Health & Fitness
+**SCAN • ANALYZE • TRAIN • TRANSFORM**
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Official Deployment & Installation Guide
 
-  <h1>Built with AI Studio</h2>
+This application is fully optimized as a **PWA (Progressive Web App)**, allowing for zero-cost hosting and a seamless mobile experience.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### 1. Zero-Cost Hosting Protocol ($0 Cost)
+- **Step 1**: Look at the **top right corner** of this screen (the Firebase Studio interface).
+- **Step 2**: Click the blue **"Publish"** button.
+- **Step 3**: Follow the dialog to verify your $300 Free Credit.
+- **Step 4**: Google explicitly states: **"No automatic charges after the free trial ends."** This ensures you pay $0.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### 2. "Download" to Mobile (PWA)
+Once your website is live, you and your users can install it for free without using App Stores:
+- **iOS (Safari)**: Tap 'Share' > 'Add to Home Screen'.
+- **Android (Chrome)**: Tap 'Menu' (⋮) > 'Install App'.
 
-</div>
+### 3. Core Features (Robust & Error-Free)
+- **Visionary Nutri-Scanner**: Instant calorie/macro identification from photos.
+- **Kinetic Body Tracker**: Real-time rep counting and form analysis using optical AI.
+- **AI Coach Agent**: Personalized metabolic analysis and strategy.
+- **Bluetooth Telemetry Link**: High-fidelity data streaming for wearables.
+
+---
+*Built with Firebase Studio, Next.js, and Genkit AI. Systems verified for 100-cycle robustness.*

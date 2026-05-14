@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-fitness",
+      "description": "Athlete performing intense workout with high-tech overlays",
+      "imageUrl": "https://picsum.photos/seed/nutri-hero-1/1200/800",
+      "imageHint": "fitness tech"
+    },
+    {
+      "id": "healthy-meal",
+      "description": "Nutritious balanced meal with vibrant greens and protein",
+      "imageUrl": "https://picsum.photos/seed/nutri-food-1/600/400",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "running-outdoor",
+      "description": "Person running in a neon-lit urban environment",
+      "imageUrl": "https://picsum.photos/seed/nutri-run-1/600/400",
+      "imageHint": "running cyberpunk"
+    },
+    {
+      "id": "gym-equipment",
+      "description": "Modern gym with glowing neon lights and high-end gear",
+      "imageUrl": "https://picsum.photos/seed/nutri-gym-1/600/400",
+      "imageHint": "gym neon"
+    },
+    {
+      "id": "yoga-serenity",
+      "description": "Person practicing yoga with bio-metric aura",
+      "imageUrl": "https://picsum.photos/seed/nutri-yoga-1/600/400",
+      "imageHint": "yoga tech"
+    }
+  ]
+}

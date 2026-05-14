@@ -1,0 +1,66 @@
+
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Stores user physical metrics and fitness goals.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "displayName": { "type": "string" },
+        "weight": { "type": "number", "description": "Weight in kg" },
+        "height": { "type": "number", "description": "Height in cm" },
+        "goal": { "type": "string", "enum": ["fat loss", "muscle gain", "fitness"] },
+        "targetCalories": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid"]
+    },
+    "MealLog": {
+      "title": "Meal Log",
+      "description": "Historical record of scanned and logged meals.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "foodName": { "type": "string" },
+        "calories": { "type": "number" },
+        "protein": { "type": "number" },
+        "carbs": { "type": "number" },
+        "fat": { "type": "number" },
+        "portionSize": { "type": "string" },
+        "timestamp": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "foodName", "calories", "timestamp"]
+    },
+    "WorkoutSession": {
+      "title": "Workout Session",
+      "description": "Records of completed exercise sessions and form feedback.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "exerciseType": { "type": "string" },
+        "repCount": { "type": "number" },
+        "averageFormScore": { "type": "number" },
+        "timestamp": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "exerciseType", "repCount", "timestamp"]
+    }
+  },
+  "auth": {
+    "providers": ["google.com", "password", "apple.com"]
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "#/entities/UserProfile",
+      "description": "Individual user settings and physical profile."
+    },
+    "/users/{userId}/meals/{mealId}": {
+      "schema": "#/entities/MealLog",
+      "description": "Collection of meals logged by the user."
+    },
+    "/users/{userId}/workouts/{workoutId}": {
+      "schema": "#/entities/WorkoutSession",
+      "description": "Collection of workouts performed by the user."
+    }
+  }
+}
